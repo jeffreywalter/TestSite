@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Northwind Contact</title>
+  <script src="https://assets.adobedtm.com/22bf1a13013f/640331cba5db/launch-11c68909c208-development.min.js" async></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="hero-card">
+      <div class="hero-copy">
+        <p class="eyebrow">Contact Demo</p>
+        <h1>Request more information and connect with our team.</h1>
+        <p class="intro">
+          Use this contact page to share your details, ask questions, and request follow-up
+          from our team. It is designed as a flexible demo experience for collecting standard
+          contact information in a clean, professional layout.
+        </p>
+        <ul class="highlights">
+          <li>Scalable solutions for modern digital engagement</li>
+          <li>Streamlined workflows that support conversion goals</li>
+          <li>Actionable insights powered by smarter customer data</li>
+        </ul>
+      </div>
+
+      <div class="form-panel">
+        <form class="contact-form" id="contactForm">
+          <div class="form-header">
+            <h2>Send us a message</h2>
+            <p>We usually reply within one business day.</p>
+          </div>
+
+          <div class="field-grid">
+            <label>
+              <span>First name</span>
+              <input type="text" name="firstName" autocomplete="given-name" value="Jeffrey" required>
+            </label>
+
+            <label>
+              <span>Last name</span>
+              <input type="text" name="lastName" autocomplete="family-name" value="Walter" required>
+            </label>
+
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" autocomplete="email" value="jwalter748@gmail.com" required>
+            </label>
+
+            <label>
+              <span>Phone</span>
+              <input type="tel" name="phone" autocomplete="tel" value="6783008276" placeholder="(555) 123-4567">
+            </label>
+
+            <label>
+              <span>Company</span>
+              <input type="text" name="company" autocomplete="organization">
+            </label>
+
+            <label>
+              <span>Subject</span>
+              <input type="text" name="subject" value="Contact Info" required>
+            </label>
+
+            <label class="full-width">
+              <span>Message</span>
+              <textarea name="message" rows="5" required>Test</textarea>
+            </label>
+          </div>
+
+          <label class="checkbox-row">
+            <input type="checkbox" name="consent" checked required>
+            <span>I agree to be contacted about my inquiry.</span>
+          </label>
+
+          <button id="form_submit" type="submit">Submit Contact Form</button>
+          <button id="support_chat" class="secondary-button" type="button">Chat with support</button>
+          <p class="status-message" id="statusMessage" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
